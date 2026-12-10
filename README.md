@@ -34,17 +34,6 @@ Industrial teams work under vastly different lighting and cognitive demands. Qal
 - **Strict Role Isolation:** Separates administrative configuration, supervisory analytics, and shop-floor execution into clean, purpose-built views.
 - **Modular Web Architecture:** Designed for fast deployment across supervisor workstations and dedicated shop-floor kiosk terminals.
 
----
-
-### 🖼️ Interface Preview
-
-> *Add sanitized screenshots (with any client names or internal data cropped/blurred) into an `assets/` folder in this repository to display them below.*
-
-#### Supervisor & Maintenance Analytics (`Light Mode`)
-![Qalva Supervisor Dashboard](assets/supervisor-dashboard.png)
-
-#### Shop-Floor Operator Terminal (`Dark Mode`)
-![Qalva Operator Terminal](assets/operator-terminal.png)
 
 ---
 
